@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0055-jump-game) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0151-reverse-words-in-a-string) |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0070-climbing-stairs) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0232-implement-queue-using-stacks) |
@@ -402,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0456-132-pattern) |
 ## Ordered Set
 |  |
