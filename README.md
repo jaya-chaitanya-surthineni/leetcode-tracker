@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0553-optimal-division](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0553-optimal-division) |
 | [0560-subarray-sum-equals-k](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0628-maximum-product-of-three-numbers) |
+| [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0905-sort-array-by-parity](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0905-sort-array-by-parity) |
 | [0929-unique-email-addresses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0929-unique-email-addresses) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0560-subarray-sum-equals-k) |
+| [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
 | [0929-unique-email-addresses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0929-unique-email-addresses) |
 | [1189-maximum-number-of-balloons](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0237-delete-node-in-a-linked-list) |
+| [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0707-design-linked-list) |
 ## Database
 |  |
@@ -367,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0232-implement-queue-using-stacks) |
+| [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
 | [0707-design-linked-list](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0707-design-linked-list) |
 ## Enumeration
 |  |
@@ -443,4 +447,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
