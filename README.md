@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2073-time-needed-to-buy-tickets) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2295-replace-elements-in-an-array) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0074-search-a-2d-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1572-matrix-diagonal-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Math
 |  |
 | ------- |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0553-optimal-division](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0553-optimal-division) |
 | [0678-valid-parenthesis-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0678-valid-parenthesis-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Hash Table
