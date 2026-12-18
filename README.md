@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0633-sum-of-square-numbers) |
 | [0829-consecutive-numbers-sum](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0829-consecutive-numbers-sum) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1688-count-of-matches-in-tournament](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2235-add-two-integers) |
 | [2652-sum-multiples](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2652-sum-multiples) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0342-power-of-four) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Counting
 |  |
