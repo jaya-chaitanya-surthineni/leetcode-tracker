@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3151-special-array-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3151-special-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0560-subarray-sum-equals-k) |
 | [1732-find-the-highest-altitude](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1732-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Recursion
 |  |
 | ------- |
@@ -461,4 +464,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0705-design-hashset) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
