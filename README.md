@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2295-replace-elements-in-an-array) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2000-reverse-prefix-of-word](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2000-reverse-prefix-of-word) |
+| [2104-sum-of-subarray-ranges](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2104-sum-of-subarray-ranges) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Bracket Sequences
 |  |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0456-132-pattern) |
+| [2104-sum-of-subarray-ranges](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2104-sum-of-subarray-ranges) |
 ## Ordered Set
 |  |
 | ------- |
