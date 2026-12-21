@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0260-single-number-iii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0260-single-number-iii) |
+| [0322-coin-change](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0455-assign-cookies) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0070-climbing-stairs) |
+| [0322-coin-change](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0518-coin-change-ii) |
 | [0553-optimal-division](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0553-optimal-division) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0322-coin-change) |
 | [1992-find-all-groups-of-farmland](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Indexed Tree
 |  |
@@ -480,9 +483,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
