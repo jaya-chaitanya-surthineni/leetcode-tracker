@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3794-reverse-string-prefix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3884-first-matching-character-from-both-ends) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Number Theory
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Prefix Sum
 |  |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0905-sort-array-by-parity) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3886-sum-of-sortable-integers) |
 ## Newton's Method
@@ -332,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1394-find-lucky-integer-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
