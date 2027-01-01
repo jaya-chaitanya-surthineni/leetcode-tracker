@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0075-sort-colors) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0074-search-a-2d-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1572-matrix-diagonal-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1992-find-all-groups-of-farmland) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/0495-teemo-attacking) |
 | [1688-count-of-matches-in-tournament](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1688-count-of-matches-in-tournament) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jaya-chaitanya-surthineni/leetcode-tracker/tree/master/1700-number-of-students-unable-to-eat-lunch) |
